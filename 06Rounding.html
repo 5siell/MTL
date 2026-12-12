@@ -119,69 +119,102 @@
     <main>
 <h2>Rounding</h2>
 
-<p>This section is for me asking Optimum every other week whether sanction rounds up or down. I'll try to include every rounding interaction here for fast tracing. <a href="https://www.warzone.com/Forum/230870-rounding-5-reference" target="_blank">Forum</a> for reference.</p>
+<p>This section exists because I kept asking Optimum every other week whether sanctions round up or down. I'll try to include every rounding interaction here so it can be looked up quickly. See the <a href="https://www.warzone.com/Forum/230870-rounding-5-reference" target="_blank">Forum</a> for reference.</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <thead>
+        <tr style="background-color: #e6f2ff;">
+            <th>Mechanic</th>
+            <th>Rounds</th>
+            <th>Example</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Sanctions</td><td>Income UP (penalty DOWN)</td><td>10 income, 25% sanction: 10 - 2.5 = 7.5 → 8</td></tr>
+        <tr><td>Reinforcement Card</td><td>To the nearest army, .5 DOWN (never below 1)</td><td>3.75 → 4, 4.5 → 4</td></tr>
+        <tr><td>Blockade &amp; Emergency Blockade</td><td>DOWN</td><td>250% on 3 armies: 7.5 → 7</td></tr>
+        <tr><td>Bomb</td><td>Armies left DOWN</td><td>50% bomb on 5 armies: 2.5 → 2 left</td></tr>
+        <tr><td>Kill Rates</td><td>UP</td><td>5 defenders at 70%: 3.5 → 4 kills</td></tr>
+        <tr><td>Attack by Percentage</td><td>DOWN</td><td>50% of 5 armies: 2.5 → 2</td></tr>
+    </tbody>
+</table>
 
 <h3>Sanctions</h3>
 
-<p>Depends how you see it:</p>
+<p>A Sanctions card reduces a player's income by a set percentage for a set number of turns, for example 25% for 4 turns. Whether it rounds up or down depends on how you look at it:</p>
 <ul>
     <li>The fractional penalty rounds DOWN.</li>
-    <li>Overall it rounds UP.</li>
-    <li><a href="https://www.warzone.com/MultiPlayer?GameID=36855257" target="_blank">Turn 5</a>. Rufus sanctions PS.
-        <p>One way to look at it:</p>
-        <ol>
-            <li>PS was at 10 income before sanctions.</li>
-            <li>Sanctions hit 25% -&gt; 2.5. PS' income rounded to 10 - 2.5 = 7.5.</li>
-            <li>7.5 becomes 8. Sanctions round UP.</li>
-        </ol>
-        <p>Another way to look at it:</p>
-        <ol>
-            <li>PS was at 10 income before sanctions.</li>
-            <li>Sanctions hit 25% -&gt; 2.5. The fractional penalty of 2.5 rounds to 2. It rounds DOWN.</li>
-            <li>Final income is 10 - 2 = 8.</li>
-        </ol>
-    </li>
+    <li>The resulting income rounds UP.</li>
 </ul>
 
-<p>In the Forum it says it rounds down; to me it always rounded up. You can find tables for sanctions on the Cards section.</p>
+<p>Take this <a href="https://war.app/MultiPlayer?GameID=36855257" target="_blank">game</a>, where on Turn 5 Rufus sanctions Photonique Symmetry (PS). One way to look at it:</p>
+<ol>
+    <li>PS was at 10 income before the sanctions.</li>
+    <li>The sanctions take away 25%, which is 2.5. PS' income becomes 10 - 2.5 = 7.5.</li>
+    <li>7.5 rounds up to 8, so sanctions round UP.</li>
+</ol>
+<p>Another way to look at it:</p>
+<ol>
+    <li>PS was at 10 income before the sanctions.</li>
+    <li>The sanctions take away 25%, which is 2.5. This fractional penalty rounds down to 2, so it rounds DOWN.</li>
+    <li>The final income is 10 - 2 = 8.</li>
+</ol>
+<p>Either way, the result is the same: 8 income. The Forum says it rounds down; to me it has always looked like it rounds up. You can find tables for sanctions in the <a href="07CardSettings.html">Card Settings</a> section.</p>
+
+<h4>Stacking Sanctions</h4>
+
+<p>In <a href="71_AseridithIslands.html">Aseridith Islands</a> the Sanctions card is set to 20% for 6 turns, and a full card arrives every 3 turns. A second sanction can therefore be played while the first one is still active, so the two stack. The important detail is that the second sanction is applied to the already-sanctioned income, not to the original income.</p>
+
+<p>Take my <a href="https://war.app/MultiPlayer?GameID=39383146" target="_blank">game</a> against Hergul and go to the end of Turn 6, right before the second sanctions take effect. From our bonuses, Hergul has 12 income and I (7ate9) have 15.</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+    <thead>
+        <tr style="background-color: #e6f2ff;">
+            <th>Player</th>
+            <th>Income from bonuses</th>
+            <th>After 1st sanction (20%)</th>
+            <th>After 2nd sanction (20%)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Hergul</td><td>12</td><td>12 - 2.4 = 9.6 → 10</td><td>10 - 2 = 8</td></tr>
+        <tr><td>7ate9</td><td>15</td><td>15 - 3 = 12</td><td>12 - 2.4 = 9.6 → 10</td></tr>
+    </tbody>
+</table>
 
 <h3>Reinforcement Card</h3>
 
-<p>Rounds DOWN</p>
+<p>The Reinforcement (RF) card rounds to the nearest whole army, and an exact half (.5) rounds DOWN. There is one exception: anything below 1 army always rounds UP, so you never get an RF of +0.</p>
+
+<p>This matters in templates like Yin'angzhou, a retired MTL template with Reinforcement set to 75% of turns passed, 4 pieces and 0 initial pieces. In this <a href="https://war.app/MultiPlayer?GameID=37445628" target="_blank">game</a> between Rufus and Vaups:</p>
 <ul>
-    <li>Exception: Anything less than 1 army always rounds UP; you don't get an RF of +0.</li>
-    <li>RF Card rounds DOWN.</li>
-    <li>No example for it; in Tarabonia's Switch it's 40%, no 0.5.</li>
-    <li>50% RF for 5 turns = 2.5 -&gt; +2 RF card.</li>
+    <li>Vaups' RF is calculated at the beginning of Turn 5 as 4 × 0.75 = 3.</li>
+    <li>Rufus' RF is calculated at the beginning of Turn 6 as 5 × 0.75 = 3.75, which rounds to 4.</li>
+    <li>An RF card on Turn 7 would be 6 × 0.75 = 4.5, which rounds down to 4.</li>
 </ul>
+<p>Similarly, a 50% RF after 5 turns gives 2.5, which becomes a +2 RF card.</p>
 
 <h3>Emergency Blockade &amp; Blockade</h3>
 
-<p>Rounds DOWN</p>
-<ul>
-    <li><a href="https://www.warzone.com/MultiPlayer?GameID=41361948" target="_blank">Turn 6</a>. 250% blockade at 3 armies. 3 -&gt; 7.5. Rounds DOWN to 7. Same for Emergency Blockade!</li>
-</ul>
+<p>Rounds DOWN. In this <a href="https://war.app/MultiPlayer?GameID=41361948" target="_blank">game</a> on Turn 6, a 250% Blockade on 3 armies gives 7.5, which rounds down to 7. The same applies to Emergency Blockade.</p>
 
 <h3>Bomb</h3>
 
-<p>Rounds DOWN</p>
-<ul>
-    <li>Bombing 5 armies -&gt; 5 × 50% = 2.5 -&gt; Rounds to 2. Kills Extra.</li>
-</ul>
+<p>The armies left after a bomb round DOWN, so the bomb kills the extra half army. Bombing 5 armies at 50% leaves 2.5, which rounds down to 2. In this <a href="https://war.app/MultiPlayer?GameID=45713897" target="_blank">game</a> between 7ate9 and Tukuro, on Turn 3 a stack of 11 armies drops to 5 after being bombed.</p>
 
 <h3>Kill Rates</h3>
 
-<p>Rounds UP</p>
+<p>Rounds UP.</p>
 <ul>
-    <li>5 Defenders at 70% kill rate kill 3.5 -&gt; 4 attackers.</li>
-    <li>2 Attackers at 75% kill rate kill 1.5 -&gt; 2 defenders.</li>
+    <li>5 defenders at a 70% kill rate kill 3.5 → 4 attackers.</li>
+    <li>2 attackers at a 75% kill rate kill 1.5 → 2 defenders.</li>
 </ul>
 
 <h3>Attack by Percentage</h3>
 
-<p>Rounds DOWN</p>
+<p>Rounds DOWN.</p>
 <ul>
-    <li>5 movable armies and 50% attack -&gt; 5 × 50% = 2.5 -&gt; Rounds down to 2.</li>
+    <li>5 movable armies with a 50% attack: 5 × 50% = 2.5 → rounds down to 2.</li>
 </ul>
     </main>
 </body>
