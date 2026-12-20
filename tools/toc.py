@@ -8,6 +8,7 @@ import glob, html, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Chapters that were never written are left out; their files are still in the repo.
 CATEGORIES = [
     ("General Information", [
         ("00Abstract.html", "Abstract"),
@@ -26,91 +27,17 @@ CATEGORIES = [
         ("09WRIntroduction.html", "WR Introduction"),
         ("10WRKillRates.html", "WR Kill Rates"),
         ("11Belarus.html", "Belarus"),
-        ("12GreatLakes.html", "Great Lakes"),
-        ("13BritishRaj.html", "British Raj"),
-        ("14RandomisedStratME.html", "Randomised Strat ME"),
         ("15StratME.html", "Strat ME"),
-        ("16Phobia.html", "Phobia"),
-        ("17FinalFantasyVII.html", "Final Fantasy VII"),
-        ("18Tor-ture.html", "Tor-ture"),
-        ("19StrategicCommanders.html", "Strategic Commanders"),
         ("20PangeaUltima.html", "Pangea Ultima"),
     ]),
-    ("Niche", [
-        ("31FrenchBrawl.html", "French Brawl"),
-        ("32YorkshireBrawl.html", "Yorkshire Brawl"),
-        ("33.Guiroma.html", "Guiroma"),
-        ("34BfME.html", "Battle for Middle Earth"),
-        ("41_7550KillRates.html", "75/50 Kill Rates"),
-        ("42_TimidLands.html", "Timid Lands"),
-        ("43_FastEarth.html", "Fast Earth"),
-    ]),
     ("Local Deployment", [
-        ("51_Local Deployment.html", "Local Deployment"),
-        ("52_TurkeyLD.html", "Turkey LD"),
-        ("53_GreeceLD.html", "Greece LD"),
         ("54_SuccessionWars.html", "Succession Wars"),
     ]),
-    ("Army Cap and Multi Attack", [
-        ("55ArmyCap.html", "Army Cap"),
-        ("56GeorgiaAC.html", "Georgia Army Cap"),
-        ("58Multi-Attack.html", "Multi Attack"),
-        ("59Bork.html", "Bork"),
-        ("60MALD.html", "MALD - MME multi attack local deployment"),
-        ("61BIVMA.html", "Battle Islands IV multi attack"),
-    ]),
-    ("Not so vanilla", [
-        ("62IslandOfRuins.html", "Island of Ruins"),
-        ("63LampuriaSwap.html", "Lampuria Swap"),
-        ("64MacedoniaNoSplit.html", "Macedonia No Split"),
-        ("65Landria.html", "Landria"),
-        ("66Earthsea.html", "Earthsea"),
-        ("67Tarabonia's Choice.html", "Tarabonia's Choice"),
-    ]),
-    ("INSS", [
-        ("68_INSS.html", "INSS"),
-        ("69_ElitistAfrica.html", "Elitist Africa"),
-        ("70_BiomesOfAmerica.html", "Biomes of America"),
-        ("71_AseridithIslands.html", "Aseridith Islands"),
-    ]),
-    ("Vanilla - 5 armies per initial territory", [
-        ("72__StratGreece.html", "Strategic Greece"),
-    ]),
-    ("Vanilla - 4 armies per initial territory - 4 spawns - 5 income", [
-        ("73__BlackSea.html", "Black Sea"),
-        ("74__Malvia.html", "Malvia"),
-        ("75__VolcanoIsland.html", "Volcano Island"),
-        ("76__WorldofWarhammer.html", "World of Warhammer"),
-    ]),
-    ("Vanilla - 4 armies per initial territory - 3 spawns - 5 income", [
-        ("77__Post-meltAntarctica.html", "Post-melt Antarctica"),
-        ("78__Basileia.html", "Basileia"),
-        ("79__BIV.html", "BIV"),
-        ("80__StratMME.html", "Strat MME - Strategic 1vs1"),
-    ]),
-    ("Vanilla - 4 armies per initial territory - 4 income", [
-        ("81__Laketown.html", "Laketown"),
-        ("82__SaudiArabia.html", "Saudi Arabia"),
-        ("83__TreasureMap.html", "Treasure Map"),
-    ]),
-    ("Vanilla - 3 armies per initial territory - 5 income", [
-        ("84__UnicornIsland.html", "Unicorn Island"),
-    ]),
-    ("Vanilla - 3 armies per initial territory - 4 income", [
-        ("85__Discovery.html", "Discovery"),
-        ("86__GMEIII.html", "GME III"),
-        ("87__Hannibal.html", "Hannibal at the Gates"),
-    ]),
     ("Vanilla - 3 armies per initial territory - 3 income", [
-        ("89__Numenor.html", "Numenor"),
         ("88__Australia.html", "Australia"),
     ]),
     ("Vanilla - 2 armies per initial territory", [
         ("90__SlowBurn.html", "Slow Burn"),
-    ]),
-    ("Luck", [
-        ("91How_Luck_Works.html", "How Luck Works"),
-        ("92CalculatingLuck.html", "Calculating Luck"),
     ]),
 ]
 
