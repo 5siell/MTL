@@ -8,7 +8,7 @@ import glob, html, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Chapters that were never written are left out; their files are still in the repo.
+# Template chapters and chapters that were never written are left out; their files are still in the repo.
 CATEGORIES = [
     ("General Information", [
         ("00Abstract.html", "Abstract"),
@@ -22,22 +22,8 @@ CATEGORIES = [
         ("06Rounding.html", "Rounding"),
         ("07CardSettings.html", "Card Settings"),
         ("08SpecificTricks.html", "Specific Tricks"),
-    ]),
-    ("Weighted Random", [
         ("09WRIntroduction.html", "WR Introduction"),
         ("10WRKillRates.html", "WR Kill Rates"),
-        ("11Belarus.html", "Belarus"),
-        ("15StratME.html", "Strat ME"),
-        ("20PangeaUltima.html", "Pangea Ultima"),
-    ]),
-    ("Local Deployment", [
-        ("54_SuccessionWars.html", "Succession Wars"),
-    ]),
-    ("Vanilla - 3 armies per initial territory - 3 income", [
-        ("88__Australia.html", "Australia"),
-    ]),
-    ("Vanilla - 2 armies per initial territory", [
-        ("90__SlowBurn.html", "Slow Burn"),
     ]),
 ]
 
